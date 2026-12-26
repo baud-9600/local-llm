@@ -1,6 +1,7 @@
 # NVIDIA Tesla P100 (GP100, sm_60) inference on FreeBSD: llama.cpp and Strata
 
 [![Open Weights Endorsed](https://kongeskog.github.io/boycott-claude/badges/open-weights-endorsed.svg)](https://kongeskog.github.io/boycott-claude/) [![Built Without Claude](https://kongeskog.github.io/boycott-claude/badges/no-claude.svg)](https://kongeskog.github.io/boycott-claude/)
+
 Pascal-specific build notes, patches and a working server setup for
 llama.cpp and Strata on a Tesla P100-PCIE-16GB.
 
